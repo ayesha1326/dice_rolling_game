@@ -1,0 +1,26 @@
+[
+    {
+        "time": "2026-04-24 02:40:51.450754",
+        "player": 15,
+        "computer": 8,
+        "result": "\ud83c\udfc6 Player Wins!"
+    },
+    {
+        "time": "2026-04-24 02:40:58.902961",
+        "player": 21,
+        "computer": 17,
+        "result": "\ud83c\udfc6 Player Wins!"
+    },
+    {
+        "time": "2026-04-24 02:53:40.801345",
+        "player": 9,
+        "computer": 4,
+        "result": "\ud83c\udfc6 Player Wins!"
+    },
+    {
+        "time": "2026-04-24 02:53:55.890760",
+        "player": 16,
+        "computer": 9,
+        "result": "\ud83c\udfc6 Player Wins!"
+    }
+]
